@@ -994,6 +994,28 @@
       ],
       "path": "2026/CC-TX-2026-11-17-002/",
       "metadata_path": "2026/CC-TX-2026-11-17-002/metadata.json"
+    },
+    {
+      "id": "CC-TX-2026-12-18-001",
+      "title": "Professional Learning, Simpler Intake, Equal Partners and Group Sessions",
+      "date": "2026-12-18",
+      "status": "Active Canon",
+      "type": "Development Checkpoint",
+      "layer": "Native macOS / Resources / Client records",
+      "from": "ConCOREdance development",
+      "to": "Brandon Hatfield, LPC and the ConCOREdance project team",
+      "authorized_by": "Brandon Hatfield, LPC",
+      "summary": "A new local development build brings seminar materials and renewal tracking together. Intake begins with a name, and a shared couple record gives both people equal space.",
+      "tags": [
+        "continuing education",
+        "professional development",
+        "resources",
+        "onboarding",
+        "couples",
+        "design doctrine"
+      ],
+      "path": "2026/CC-TX-2026-12-18-001/",
+      "metadata_path": "2026/CC-TX-2026-12-18-001/metadata.json"
     }
   ]
 }

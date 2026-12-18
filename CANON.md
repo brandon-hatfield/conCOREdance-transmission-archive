@@ -1,6 +1,10 @@
 # ConCOREdance authoritative project state
 
-Reconciled October 28, 2026; updated November 17, 2026. This file is the current-state entry point into the transmission archive. Historical transmissions preserve what was known at their dates; later corrections take precedence where explicitly stated. A statement is authoritative only within its stated evidence and verification limits.
+Reconciled October 28, 2026; updated December 18, 2026. This file is the current-state entry point into the transmission archive. Historical transmissions preserve what was known at their dates; later corrections take precedence where explicitly stated. A statement is authoritative only within its stated evidence and verification limits.
+
+## December 18, 2026 · Local development checkpoint
+
+[Professional learning, simpler intake, equal partners and group sessions](archive/2026/CC-TX-2026-12-18-001/) documents the local native changes and fresh test scope. This partial source checkpoint does not establish a release or completion of earlier beta gates. [Structured request](requests/CC-TX-2026-12-18-001.md) · [Markdown record](transmissions/2026/CC-TX-2026-12-18-001.md)
 
 ## Public beta visuals — November 21
 
